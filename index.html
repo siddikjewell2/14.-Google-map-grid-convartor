@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bangladesh Grid Reference Map</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+</head>
+<body>
+    <div id="map-container">
+        <div id="map"></div>
+        <div id="controls">
+            <h3>Grid Reference System</h3>
+            <label>Grid Level:</label>
+            <select id="grid-level">
+                <option value="1">1 Degree</option>
+                <option value="2">1 Minute</option>
+                <option value="3">1 Second</option>
+            </select>
+            <button id="save-grid">Save Grid Data</button>
+        </div>
+        <div id="grid-info">
+            <p>Hover over grid to see reference</p>
+            <div id="current-grid">Grid: --</div>
+        </div>
+    </div>
+    <script src="grid_calculator.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

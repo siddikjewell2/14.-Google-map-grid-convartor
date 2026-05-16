@@ -1,0 +1,11 @@
+project/
+│
+├── index.html
+├── style.css
+├── script.js
+├── grid_calculator.js
+├── grid_data/
+│   ├── grid_1_degree.json
+│   ├── grid_1_minute.json
+│   └── grid_1_second.json
+└── README.md
